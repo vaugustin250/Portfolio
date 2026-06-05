@@ -4,7 +4,7 @@ import { Code2, Mail, Phone, UserRound } from 'lucide-react'
 import { Toast } from './Toast.jsx'
 
 const contacts = [
-  { label: 'Email', value: 'vaugustin@gmail.com', icon: Mail, copy: true },
+  { label: 'Email', value: 'vaugustin250@gmail.com', icon: Mail, copy: true },
   { label: 'Phone', value: '+91 93448 16753', icon: Phone, copy: true },
   { label: 'GitHub', value: 'github.com/vaugustin250', icon: Code2, href: 'https://github.com/vaugustin250' },
   { label: 'LinkedIn', value: 'linkedin.com/in/v-augustin-prabakar', icon: UserRound, href: 'https://linkedin.com/in/v-augustin-prabakar' }
