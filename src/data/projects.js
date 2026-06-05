@@ -1,0 +1,121 @@
+export const projects = [
+  {
+    id: 1,
+    name: 'Smart City Air Quality Bot',
+    repoSlug: 'smart-city-air-quality-bot',
+    description: 'RPA + AI bot for real-time air quality monitoring in smart city infrastructure.',
+    longDesc: 'Automated bot that scrapes, processes, and alerts on air quality index data using Python RPA techniques. Integrates with city sensor APIs and sends smart notifications — a practical AI automation pipeline for urban infrastructure.',
+    stack: ['Python', 'RPA', 'AI', 'Automation', 'API Integration'],
+    tags: ['AI', 'RPA', 'Automation'],
+    category: 'AI',
+    featured: true,
+    liveUrl: '',
+    repoUrl: 'https://github.com/vaugustin250/smart-city-air-quality-bot'
+  },
+  {
+    id: 2,
+    name: 'CodeBuddy — AI Coding Assistant',
+    repoSlug: 'Code_Dude',
+    description: 'Full-stack AI coding assistant powered by DeepSeek API with real-time suggestions.',
+    longDesc: 'Complete web app featuring JWT auth, DeepSeek API integration for code completions, a React + Vite frontend, Node.js/Express backend, MongoDB for history — deployed live on Render (backend) and Vercel (frontend).',
+    stack: ['Node.js', 'React.js', 'MongoDB', 'DeepSeek API', 'JWT', 'Vite', 'Express.js'],
+    tags: ['AI', 'Full-Stack', 'Deployed'],
+    category: 'AI',
+    featured: true,
+    liveUrl: '',
+    repoUrl: 'https://github.com/vaugustin250/Code_Dude'
+  },
+  {
+    id: 3,
+    name: 'Deepfake Detection System',
+    repoSlug: 'DeepFake_Detection_app',
+    description: 'CNN model to classify real vs AI-generated media using deep learning.',
+    longDesc: 'Uses OpenCV for frame extraction and a custom CNN built with TensorFlow/Keras to detect deepfake videos and images. Includes a Flask web interface for file upload and real-time classification results.',
+    stack: ['Python', 'TensorFlow', 'Keras', 'OpenCV', 'CNN', 'Flask'],
+    tags: ['AI/ML', 'Deep Learning'],
+    category: 'AI/ML',
+    featured: true,
+    liveUrl: '',
+    repoUrl: 'https://github.com/vaugustin250/DeepFake_Detection_app'
+  },
+  {
+    id: 4,
+    name: 'StaffTrack — Employee Management',
+    repoSlug: 'StaffTrack---Employee-Management-System',
+    description: 'Full-stack employee management system with attendance tracking and CRUD operations.',
+    longDesc: 'Web-based HR tool featuring employee records, attendance logs, role management, and a clean responsive interface built with vanilla HTML/CSS/JS — designed for small teams and SMEs.',
+    stack: ['HTML', 'CSS', 'JavaScript', 'Web'],
+    tags: ['Web', 'Full-Stack'],
+    category: 'Web',
+    featured: false,
+    liveUrl: '',
+    repoUrl: 'https://github.com/vaugustin250/StaffTrack---Employee-Management-System'
+  },
+  {
+    id: 5,
+    name: 'Closira',
+    repoSlug: 'Closira',
+    description: 'Modern JavaScript web application with interactive UI and component architecture.',
+    longDesc: 'Frontend JavaScript application featuring dynamic component rendering, event-driven UI interactions, and a clean modern design — built to demonstrate solid JS fundamentals and UI/UX thinking.',
+    stack: ['JavaScript', 'HTML', 'CSS'],
+    tags: ['Web', 'JavaScript'],
+    category: 'Web',
+    featured: false,
+    liveUrl: '',
+    repoUrl: 'https://github.com/vaugustin250/Closira'
+  },
+  {
+    id: 6,
+    name: 'Heart Disease Prediction App',
+    repoSlug: 'HeartDiseaseApp',
+    description: 'ML classifier predicting cardiovascular risk from clinical patient data.',
+    longDesc: 'Trained a Scikit-learn classification model on clinical health features to predict heart disease risk with strong accuracy. Includes a Flask interface for doctors to input patient data and get instant risk predictions.',
+    stack: ['Python', 'Scikit-learn', 'Pandas', 'Flask', 'ML'],
+    tags: ['AI/ML', 'Healthcare'],
+    category: 'AI/ML',
+    featured: false,
+    liveUrl: '',
+    repoUrl: 'https://github.com/vaugustin250/HeartDiseaseApp'
+  },
+  {
+    id: 7,
+    name: 'Village Assistant Chatbot',
+    repoSlug: 'Village_assistant',
+    description: 'NLP chatbot helping rural citizens discover government schemes in local language context.',
+    longDesc: 'AI assistant that maps user queries to relevant government welfare schemes, documents, and procedures. Uses intent recognition and keyword matching — designed for low-literacy users with simple conversational UX.',
+    stack: ['Python', 'NLP', 'Chatbot', 'Intent Recognition'],
+    tags: ['AI', 'NLP', 'Social Impact'],
+    category: 'AI',
+    featured: false,
+    liveUrl: '',
+    repoUrl: 'https://github.com/vaugustin250/Village_assistant'
+  },
+  {
+    id: 8,
+    name: 'MusicApp — React Native',
+    repoSlug: 'music_app',
+    description: 'Cross-platform music app with Redux state management and iTunes API integration.',
+    longDesc: 'Built with React Native for iOS/Android and React Native Web for browser. Features Redux Toolkit global state, iTunes Search API, smooth pagination, offline persistence, and responsive layout — all in TypeScript.',
+    stack: ['React Native', 'TypeScript', 'Redux Toolkit', 'iTunes API', 'Vercel'],
+    tags: ['Mobile', 'React Native'],
+    category: 'Mobile',
+    featured: true,
+    liveUrl: '',
+    repoUrl: 'https://github.com/vaugustin250/music_app'
+  },
+  {
+    id: 9,
+    name: 'Plagiarism Detection App',
+    repoSlug: 'plagiarism-detection-app',
+    description: 'NLP plagiarism checker using TF-IDF & cosine similarity for document comparison.',
+    longDesc: 'Multi-document plagiarism detection tool using TF-IDF vectorization and cosine similarity scoring. Supports bulk uploads, similarity percentage reports, and highlighted matching sections via a Flask web interface.',
+    stack: ['Python', 'NLP', 'TF-IDF', 'Scikit-learn', 'Flask', 'Cosine Similarity'],
+    tags: ['NLP', 'AI/ML'],
+    category: 'NLP',
+    featured: false,
+    liveUrl: '',
+    repoUrl: 'https://github.com/vaugustin250/plagiarism-detection-app'
+  }
+]
+
+export const categories = ['All', 'AI', 'AI/ML', 'Mobile', 'Web', 'NLP']
